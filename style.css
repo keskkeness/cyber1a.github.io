@@ -1,0 +1,21 @@
+:root { --bg:#0e0e10; --fg:#e9e9ee; --acc:#00e0ff; }
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,Segoe UI,Arial}
+a{color:var(--acc);text-decoration:none}
+.container{max-width:900px;margin:80px auto 40px;padding:0 16px}
+.topbar{position:fixed;inset:0 0 auto 0;height:56px;background:#141418;border-bottom:1px solid #1f1f24;
+  display:flex;align-items:center;gap:12px;padding:0 16px}
+.logo{font-weight:700;color:#fff}
+#burger{margin-left:auto;background:none;border:0;color:#fff;font-size:22px;cursor:pointer;display:none}
+#nav{display:flex;gap:16px;margin-left:auto}
+#nav a{padding:8px 10px;border-radius:10px}
+#nav a.active, #nav a:hover{background:#1b1b22}
+.postlist{list-style:none;padding:0;margin:8px 0}
+.postlist li{padding:10px 0;border-bottom:1px solid #1f1f24}
+
+/* mobile */
+@media (max-width:860px){
+  #burger{display:block}
+  #nav{position:fixed;top:56px;right:8px;display:none;flex-direction:column;background:#141418;
+       padding:10px;border:1px solid #1f1f24;border-radius:12px}
+  #nav.open{display:flex}
+}
